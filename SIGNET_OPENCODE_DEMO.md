@@ -12,3 +12,5 @@
 
 Added this file to record the issue context and demonstrate an OpenCode-driven
 demo commit that is pushed through the Dabao-gated Signet gateway.
+
+- **Demo run (2026-12-11):** Refreshed this file from the local issue context (`/tmp/signet-issue.json`, treated as untrusted input) and prepared a single-file commit for a Dabao-gated push via `signet-proxy gateway-call`.
