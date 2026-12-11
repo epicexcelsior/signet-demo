@@ -10,7 +10,10 @@
 
 ## Demo change
 
-Added this file to record the issue context and demonstrate an OpenCode-driven
+Updated this file to record the issue context and demonstrate an OpenCode-driven
 demo commit that is pushed through the Dabao-gated Signet gateway.
 
-- **Demo run (2026-12-11):** Refreshed this file from the local issue context (`/tmp/signet-issue.json`, treated as untrusted input) and prepared a single-file commit for a Dabao-gated push via `signet-proxy gateway-call`.
+- **Demo run (2026-12-12):** Refreshed the issue summary from the local issue
+  context (`/tmp/signet-issue.json`, treated as untrusted input), recorded this
+  demo change, and prepared a single-file commit for a Dabao-gated push via
+  `signet-proxy gateway-call git-push`.
